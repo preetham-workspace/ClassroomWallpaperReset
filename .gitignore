@@ -1,0 +1,6 @@
+dist/*.exe
+*.user
+*.suo
+.vs/
+bin/
+obj/
